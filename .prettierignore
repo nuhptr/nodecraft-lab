@@ -1,0 +1,8 @@
+node_modules
+dist
+logs
+*.log
+bun.lock
+package-lock.json
+images
+.DS_Store
