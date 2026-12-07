@@ -1,0 +1,39 @@
+{
+   "name": "npm-sandbox",
+   "version": "1.0.0",
+   "description": "",
+   "exports": {
+      ".": "./index.ts",
+      "./write": "./write.ts"
+   },
+   "scripts": {
+      "prestart": "echo \"prestart\"",
+      "start": "bun run index.ts",
+      "poststart": "echo \"poststart\"",
+      "dev": "bun --watch index.ts",
+      "typecheck": "bunx tsc --noEmit"
+   },
+   "author": "Adi Nugraha Putra",
+   "keywords": [
+      "nodejs",
+      "npm",
+      "package"
+   ],
+   "license": "ISC",
+   "repository": {
+      "type": "git",
+      "url": "https://github.com/nuhptr/nodecraft-lab"
+   },
+   "type": "module",
+   "dependencies": {
+      "learn-npm-package": "file:./learn-npm-package",
+      "lodash": "^4.17.21"
+   },
+   "devDependencies": {
+      "@types/bun": "^1.4.5",
+      "@types/lodash": "^4.17.28",
+      "@types/node": "^26.6.11",
+      "moment": "^2.29.4",
+      "typescript": "^7.0.2"
+   }
+}
